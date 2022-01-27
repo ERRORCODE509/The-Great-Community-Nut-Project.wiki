@@ -1,4 +1,4 @@
-"id": "mon_nut_golem",
+    "id": "mon_nut_golem",
 
     "type": "MONSTER",
 
